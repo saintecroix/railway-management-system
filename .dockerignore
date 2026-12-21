@@ -3,3 +3,10 @@ docker-compose.yaml
 Dockerfile
 ssl/
 .git
+node_modules/
+.idea/
+.vscode/
+.DS_Store
+.env
+.env.*
+*~

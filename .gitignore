@@ -1,0 +1,19 @@
+# Local editor and OS files
+.idea/
+.vscode/
+.DS_Store
+*~
+
+# Local configuration and TLS files
+.env
+.env.*
+!.env.example
+/ssl/
+*.key
+
+# Generated dependencies, binaries and test output
+node_modules/
+/web
+/web.exe
+*.test
+coverage.out
